@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    color-scheme: dark;
+  }
+
+  body {
+    background-color: #060714;
+    background-image:
+      radial-gradient(ellipse 80% 50% at 50% -15%, rgba(124, 58, 237, 0.22), transparent),
+      radial-gradient(ellipse 50% 40% at 85% 20%, rgba(168, 85, 247, 0.12), transparent),
+      radial-gradient(ellipse 45% 40% at 15% 65%, rgba(79, 70, 229, 0.1), transparent);
+    min-height: 100vh;
+  }
+}
+
+.studio-glass {
+  @apply bg-white/[0.035] backdrop-blur-xl border border-white/[0.09] shadow-[0_20px_50px_rgba(3,4,15,0.55)];
+}
+
+.studio-glass-subtle {
+  @apply bg-white/[0.025] backdrop-blur-md border border-white/[0.07];
+}
+
+/* Dark theme styling for native audio controls */
+audio {
+  color-scheme: dark;
+  height: 40px;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #060714;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(139, 92, 246, 0.35);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(167, 139, 250, 0.55);
+}

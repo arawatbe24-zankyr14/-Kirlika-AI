@@ -1,0 +1,60 @@
+{
+  "project": "Kirlika V3",
+  "input_audio": "test303ajeebdastaan.ogg",
+  "audio_duration_s": 43.354,
+  "estimated_bpm": 83.354,
+  "estimated_key": "C# major",
+  "key_profile_correlation": 0.7528,
+  "confident_melody_frames": 3893,
+  "chord_decision_windows": 16,
+  "merged_chord_sections": 13,
+  "chord_progression": [
+    "D#:min",
+    "G#:maj",
+    "C#:maj",
+    "G#:maj",
+    "D#:min",
+    "G#:maj",
+    "C#:maj",
+    "A#:min",
+    "D#:min",
+    "G#:maj",
+    "C:dim",
+    "C#:maj",
+    "F#:maj"
+  ],
+  "swara_model": "Not evaluated",
+  "swara_pseudo_label_test_accuracy": null,
+  "swara_pseudo_label_test_macro_f1": null,
+  "model_comparison": [
+    {
+      "model": "XGBoost",
+      "val_accuracy": 0.5951968844655993,
+      "val_macro_f1": 0.5426996265763022,
+      "test_accuracy": 0.5757073386383731,
+      "test_macro_f1": 0.5344321994950453
+    },
+    {
+      "model": "RandomForest",
+      "val_accuracy": 0.6110990913024664,
+      "val_macro_f1": 0.5332120602892373,
+      "test_accuracy": 0.5898541114058355,
+      "test_macro_f1": 0.5241634209496183
+    },
+    {
+      "model": "ExtraTrees",
+      "val_accuracy": 0.5907615750757248,
+      "val_macro_f1": 0.5069206047242016,
+      "test_accuracy": 0.5722811671087533,
+      "test_macro_f1": 0.5059253902378706
+    },
+    {
+      "model": "BiLSTM",
+      "val_accuracy": 0.5318044136737343,
+      "val_macro_f1": 0.4801329216051295,
+      "test_accuracy": 0.5218832891246684,
+      "test_macro_f1": 0.4847003838522936
+    }
+  ],
+  "note": "Saraga does not supply chord labels in its documented annotation set. Chord selection here is theory-guided."
+}

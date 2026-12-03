@@ -1,0 +1,48 @@
+# Python environments and cache
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Node dependencies and builds
+node_modules/
+dist/
+.vite/
+
+# Credentials
+.env
+.env.*
+!.env.example
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Datasets and archives
+*.zip
+POP909-Dataset*/
+Saraga*/
+
+# Large audio and generated media
+*.wav
+*.ogg
+*.mp3
+*.mid
+
+# Model weights and caches
+*.pt
+*.pth
+*.joblib
+*.pkl
+.cache/
+
+# Installers and temporary files
+*.msi
+~$*
+*.log
+.DS_Store
+Thumbs.db
+
+kirlika_api/data/
+
